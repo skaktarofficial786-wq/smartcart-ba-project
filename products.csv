@@ -1,0 +1,401 @@
+product_id,sku,product_name,category,selling_price,cost_price
+1,JW-0001,Meenakari Bracelet (Red),Jewellery,209.0,117.0
+2,JW-0002,Pearl Drop Anklet (Black),Jewellery,429.0,277.0
+3,JW-0003,Rose Gold Bracelet (Pink),Jewellery,449.0,294.0
+4,JW-0004,Pearl Drop Ring (Grey),Jewellery,479.0,297.0
+5,JW-0005,Oxidised Silver Anklet (Gold),Jewellery,409.0,227.0
+6,JW-0006,Rose Gold Earrings (Black),Jewellery,269.0,157.0
+7,JW-0007,Oxidised Silver Necklace Set (Black),Jewellery,459.0,262.0
+8,JW-0008,Pearl Drop Jhumka (Black),Jewellery,359.0,214.0
+9,JW-0009,Kundan Necklace Set (Gold),Jewellery,289.0,185.0
+10,JW-0010,Kundan Jhumka (Pink),Jewellery,909.0,505.0
+11,JW-0011,Gold-Plated Jhumka (Pink),Jewellery,669.0,431.0
+12,JW-0012,Pearl Drop Earrings (Black),Jewellery,619.0,341.0
+13,JW-0013,Oxidised Silver Bracelet (Red),Jewellery,339.0,196.0
+14,JW-0014,Rose Gold Necklace Set (Green),Jewellery,679.0,419.0
+15,JW-0015,Meenakari Anklet (White),Jewellery,2029.0,1175.0
+16,JW-0016,Pearl Drop Jhumka (White),Jewellery,369.0,219.0
+17,JW-0017,Meenakari Necklace Set (Pink),Jewellery,429.0,250.0
+18,JW-0018,Oxidised Silver Ring (Black),Jewellery,379.0,250.0
+19,JW-0019,Gold-Plated Earrings (Black),Jewellery,259.0,143.0
+20,JW-0020,Gold-Plated Necklace Set (Green),Jewellery,379.0,236.0
+21,JW-0021,Pearl Drop Jhumka (Grey),Jewellery,229.0,120.0
+22,JW-0022,Meenakari Earrings (Grey),Jewellery,379.0,208.0
+23,JW-0023,Meenakari Bracelet (Red),Jewellery,369.0,190.0
+24,JW-0024,Rose Gold Necklace Set (Red),Jewellery,979.0,566.0
+25,JW-0025,Pearl Drop Anklet (White),Jewellery,509.0,329.0
+26,JW-0026,Pearl Drop Bracelet (Blue),Jewellery,279.0,175.0
+27,JW-0027,Pearl Drop Anklet (Red),Jewellery,669.0,433.0
+28,JW-0028,Pearl Drop Jhumka (Blue),Jewellery,219.0,138.0
+29,JW-0029,Gold-Plated Earrings (Pink),Jewellery,409.0,255.0
+30,JW-0030,Pearl Drop Necklace Set (Red),Jewellery,309.0,197.0
+31,JW-0031,Gold-Plated Anklet (Grey),Jewellery,419.0,232.0
+32,JW-0032,Kundan Anklet (Gold),Jewellery,479.0,261.0
+33,JW-0033,Gold-Plated Earrings (White),Jewellery,339.0,182.0
+34,JW-0034,Oxidised Silver Jhumka (Green),Jewellery,369.0,237.0
+35,JW-0035,Rose Gold Necklace Set (Pink),Jewellery,699.0,363.0
+36,JW-0036,Kundan Necklace Set (Gold),Jewellery,819.0,471.0
+37,JW-0037,Gold-Plated Anklet (Blue),Jewellery,679.0,420.0
+38,JW-0038,Meenakari Necklace Set (Grey),Jewellery,1019.0,616.0
+39,JW-0039,Rose Gold Ring (Grey),Jewellery,299.0,182.0
+40,JW-0040,Meenakari Anklet (Green),Jewellery,399.0,206.0
+41,JW-0041,Oxidised Silver Necklace Set (Black),Jewellery,319.0,165.0
+42,JW-0042,Meenakari Anklet (Black),Jewellery,259.0,141.0
+43,JW-0043,Oxidised Silver Jhumka (Black),Jewellery,989.0,532.0
+44,JW-0044,Kundan Ring (Gold),Jewellery,489.0,306.0
+45,JW-0045,Kundan Necklace Set (Blue),Jewellery,469.0,276.0
+46,JW-0046,Kundan Bracelet (White),Jewellery,259.0,162.0
+47,JW-0047,Kundan Necklace Set (Red),Jewellery,689.0,348.0
+48,JW-0048,Oxidised Silver Anklet (Red),Jewellery,749.0,399.0
+49,JW-0049,Kundan Necklace Set (White),Jewellery,699.0,454.0
+50,JW-0050,Pearl Drop Anklet (Red),Jewellery,919.0,484.0
+51,JW-0051,Kundan Ring (Grey),Jewellery,889.0,547.0
+52,JW-0052,Kundan Bracelet (Pink),Jewellery,939.0,511.0
+53,JW-0053,Rose Gold Anklet (White),Jewellery,819.0,496.0
+54,JW-0054,Rose Gold Necklace Set (Black),Jewellery,359.0,211.0
+55,JW-0055,Oxidised Silver Necklace Set (Gold),Jewellery,449.0,260.0
+56,JW-0056,Pearl Drop Necklace Set (Grey),Jewellery,549.0,300.0
+57,JW-0057,Meenakari Necklace Set (Pink),Jewellery,519.0,277.0
+58,JW-0058,Rose Gold Jhumka (Gold),Jewellery,559.0,348.0
+59,JW-0059,Pearl Drop Earrings (White),Jewellery,579.0,371.0
+60,JW-0060,Kundan Bracelet (Blue),Jewellery,379.0,205.0
+61,JW-0061,Rose Gold Necklace Set (Gold),Jewellery,549.0,298.0
+62,JW-0062,Oxidised Silver Necklace Set (Grey),Jewellery,749.0,396.0
+63,JW-0063,Oxidised Silver Necklace Set (Green),Jewellery,519.0,304.0
+64,JW-0064,Gold-Plated Jhumka (White),Jewellery,729.0,432.0
+65,JW-0065,Oxidised Silver Jhumka (Blue),Jewellery,509.0,256.0
+66,JW-0066,Pearl Drop Earrings (Blue),Jewellery,369.0,218.0
+67,JW-0067,Pearl Drop Necklace Set (Green),Jewellery,369.0,225.0
+68,JW-0068,Gold-Plated Ring (Black),Jewellery,579.0,361.0
+69,JW-0069,Oxidised Silver Jhumka (Pink),Jewellery,299.0,156.0
+70,JW-0070,Meenakari Necklace Set (Red),Jewellery,1019.0,522.0
+71,JW-0071,Meenakari Earrings (Blue),Jewellery,279.0,147.0
+72,JW-0072,Kundan Bracelet (Red),Jewellery,609.0,365.0
+73,JW-0073,Meenakari Ring (Red),Jewellery,659.0,432.0
+74,JW-0074,Gold-Plated Necklace Set (Green),Jewellery,679.0,394.0
+75,JW-0075,Kundan Necklace Set (White),Jewellery,579.0,308.0
+76,JW-0076,Rose Gold Ring (Green),Jewellery,439.0,281.0
+77,JW-0077,Oxidised Silver Anklet (Red),Jewellery,719.0,474.0
+78,JW-0078,Oxidised Silver Ring (Gold),Jewellery,709.0,422.0
+79,JW-0079,Oxidised Silver Earrings (Green),Jewellery,219.0,124.0
+80,JW-0080,Oxidised Silver Necklace Set (Pink),Jewellery,359.0,186.0
+81,JW-0081,Rose Gold Ring (Blue),Jewellery,499.0,309.0
+82,JW-0082,Meenakari Bracelet (Grey),Jewellery,419.0,261.0
+83,JW-0083,Kundan Necklace Set (White),Jewellery,439.0,250.0
+84,JW-0084,Gold-Plated Earrings (Gold),Jewellery,819.0,424.0
+85,JW-0085,Kundan Earrings (Blue),Jewellery,259.0,160.0
+86,JW-0086,Pearl Drop Necklace Set (Black),Jewellery,529.0,310.0
+87,JW-0087,Gold-Plated Bracelet (Black),Jewellery,369.0,208.0
+88,JW-0088,Kundan Jhumka (White),Jewellery,619.0,328.0
+89,JW-0089,Meenakari Jhumka (Grey),Jewellery,559.0,356.0
+90,JW-0090,Pearl Drop Bracelet (Blue),Jewellery,559.0,327.0
+91,JW-0091,Pearl Drop Earrings (Blue),Jewellery,799.0,505.0
+92,JW-0092,Oxidised Silver Bracelet (White),Jewellery,1049.0,611.0
+93,JW-0093,Oxidised Silver Ring (Black),Jewellery,309.0,199.0
+94,JW-0094,Kundan Necklace Set (Pink),Jewellery,319.0,205.0
+95,JW-0095,Kundan Necklace Set (Green),Jewellery,329.0,186.0
+96,JW-0096,Rose Gold Jhumka (Pink),Jewellery,379.0,248.0
+97,JW-0097,Meenakari Jhumka (White),Jewellery,389.0,204.0
+98,JW-0098,Meenakari Earrings (Gold),Jewellery,299.0,175.0
+99,JW-0099,Rose Gold Anklet (Green),Jewellery,389.0,243.0
+100,JW-0100,Kundan Ring (Blue),Jewellery,299.0,153.0
+101,JW-0101,Pearl Drop Necklace Set (White),Jewellery,379.0,207.0
+102,JW-0102,Oxidised Silver Necklace Set (White),Jewellery,409.0,238.0
+103,JW-0103,Pearl Drop Anklet (Blue),Jewellery,429.0,268.0
+104,JW-0104,Kundan Necklace Set (Grey),Jewellery,459.0,294.0
+105,JW-0105,Gold-Plated Earrings (Black),Jewellery,909.0,509.0
+106,JW-0106,Meenakari Bracelet (Red),Jewellery,739.0,427.0
+107,JW-0107,Kundan Jhumka (Grey),Jewellery,549.0,306.0
+108,JW-0108,Oxidised Silver Ring (Blue),Jewellery,379.0,191.0
+109,JW-0109,Kundan Anklet (Grey),Jewellery,379.0,216.0
+110,JW-0110,Gold-Plated Necklace Set (Black),Jewellery,259.0,168.0
+111,CL-0001,Embroidered Jacket (Green),Clothing,849.0,492.0
+112,CL-0002,Cotton Shirt (Green),Clothing,909.0,566.0
+113,CL-0003,Linen Hoodie (Blue),Clothing,1279.0,792.0
+114,CL-0004,Linen Hoodie (Green),Clothing,359.0,201.0
+115,CL-0005,Embroidered Palazzo (Grey),Clothing,709.0,444.0
+116,CL-0006,Cotton Shirt (Black),Clothing,1149.0,611.0
+117,CL-0007,Printed Hoodie (Pink),Clothing,1609.0,1070.0
+118,CL-0008,Linen Palazzo (Gold),Clothing,799.0,419.0
+119,CL-0009,Fleece Hoodie (Grey),Clothing,489.0,299.0
+120,CL-0010,Embroidered Palazzo (Red),Clothing,1159.0,716.0
+121,CL-0011,Linen Hoodie (Grey),Clothing,1759.0,1008.0
+122,CL-0012,Linen Hoodie (Red),Clothing,719.0,475.0
+123,CL-0013,Denim Jacket (Gold),Clothing,1509.0,1010.0
+124,CL-0014,Cotton Palazzo (Red),Clothing,809.0,522.0
+125,CL-0015,Cotton Shirt (Gold),Clothing,1209.0,764.0
+126,CL-0016,Printed Jacket (White),Clothing,1329.0,797.0
+127,CL-0017,Denim Shirt (Pink),Clothing,929.0,516.0
+128,CL-0018,Linen T-Shirt (Green),Clothing,2939.0,1981.0
+129,CL-0019,Linen Kurti (Grey),Clothing,1049.0,601.0
+130,CL-0020,Linen Palazzo (Blue),Clothing,949.0,605.0
+131,CL-0021,Embroidered Shirt (Pink),Clothing,1929.0,1179.0
+132,CL-0022,Cotton Hoodie (Grey),Clothing,829.0,462.0
+133,CL-0023,Fleece Kurti (Black),Clothing,609.0,317.0
+134,CL-0024,Printed Kurti (White),Clothing,839.0,526.0
+135,CL-0025,Denim Shirt (Gold),Clothing,1459.0,952.0
+136,CL-0026,Fleece Kurti (Pink),Clothing,839.0,471.0
+137,CL-0027,Printed T-Shirt (Red),Clothing,1049.0,575.0
+138,CL-0028,Linen T-Shirt (White),Clothing,839.0,565.0
+139,CL-0029,Fleece Kurti (Blue),Clothing,519.0,281.0
+140,CL-0030,Printed Kurti (Green),Clothing,949.0,609.0
+141,CL-0031,Fleece Hoodie (Grey),Clothing,679.0,416.0
+142,CL-0032,Denim Shirt (Black),Clothing,579.0,316.0
+143,CL-0033,Printed T-Shirt (Gold),Clothing,1019.0,580.0
+144,CL-0034,Linen Shirt (Red),Clothing,1049.0,610.0
+145,CL-0035,Cotton Kurti (Green),Clothing,579.0,339.0
+146,CL-0036,Printed Shirt (White),Clothing,539.0,299.0
+147,CL-0037,Denim Jacket (Gold),Clothing,619.0,380.0
+148,CL-0038,Fleece T-Shirt (Green),Clothing,1619.0,1027.0
+149,CL-0039,Denim T-Shirt (Gold),Clothing,569.0,328.0
+150,CL-0040,Fleece T-Shirt (Gold),Clothing,1489.0,1007.0
+151,CL-0041,Linen Shirt (Gold),Clothing,1019.0,672.0
+152,CL-0042,Fleece Hoodie (Blue),Clothing,1109.0,710.0
+153,CL-0043,Cotton Kurti (Black),Clothing,579.0,368.0
+154,CL-0044,Embroidered Shirt (Green),Clothing,819.0,537.0
+155,CL-0045,Cotton Hoodie (White),Clothing,979.0,594.0
+156,CL-0046,Cotton Kurti (Blue),Clothing,519.0,312.0
+157,CL-0047,Printed T-Shirt (Red),Clothing,1569.0,927.0
+158,CL-0048,Fleece T-Shirt (Pink),Clothing,1189.0,781.0
+159,CL-0049,Linen Jacket (Black),Clothing,909.0,548.0
+160,CL-0050,Linen Shirt (Grey),Clothing,749.0,418.0
+161,CL-0051,Printed Hoodie (Pink),Clothing,1789.0,1210.0
+162,CL-0052,Printed T-Shirt (Gold),Clothing,1259.0,843.0
+163,CL-0053,Cotton Hoodie (White),Clothing,879.0,540.0
+164,CL-0054,Fleece Jacket (Black),Clothing,499.0,302.0
+165,CL-0055,Embroidered Kurti (Grey),Clothing,689.0,433.0
+166,CL-0056,Linen Jacket (Red),Clothing,919.0,538.0
+167,CL-0057,Cotton Jacket (Grey),Clothing,2509.0,1409.0
+168,CL-0058,Cotton Palazzo (Black),Clothing,769.0,473.0
+169,CL-0059,Linen T-Shirt (Red),Clothing,1009.0,548.0
+170,CL-0060,Linen Shirt (Pink),Clothing,939.0,628.0
+171,CL-0061,Printed Kurti (Pink),Clothing,879.0,528.0
+172,CL-0062,Embroidered T-Shirt (White),Clothing,1239.0,745.0
+173,CL-0063,Printed T-Shirt (Red),Clothing,659.0,410.0
+174,CL-0064,Linen Shirt (Grey),Clothing,399.0,259.0
+175,CL-0065,Printed Hoodie (Pink),Clothing,1399.0,829.0
+176,CL-0066,Fleece Hoodie (Pink),Clothing,779.0,412.0
+177,CL-0067,Linen Hoodie (Gold),Clothing,1239.0,733.0
+178,CL-0068,Denim Jacket (Gold),Clothing,1569.0,888.0
+179,CL-0069,Denim Hoodie (Red),Clothing,459.0,259.0
+180,CL-0070,Fleece Kurti (Green),Clothing,889.0,549.0
+181,CL-0071,Cotton T-Shirt (White),Clothing,529.0,335.0
+182,CL-0072,Fleece Jacket (Blue),Clothing,2299.0,1493.0
+183,CL-0073,Denim Palazzo (Black),Clothing,1169.0,650.0
+184,CL-0074,Linen Kurti (Green),Clothing,1189.0,693.0
+185,CL-0075,Fleece Hoodie (White),Clothing,519.0,347.0
+186,CL-0076,Cotton Palazzo (Green),Clothing,709.0,472.0
+187,CL-0077,Linen Shirt (Grey),Clothing,769.0,518.0
+188,CL-0078,Fleece Kurti (Grey),Clothing,1029.0,647.0
+189,CL-0079,Embroidered Jacket (Red),Clothing,1209.0,634.0
+190,CL-0080,Linen Jacket (Black),Clothing,969.0,652.0
+191,CL-0081,Linen Shirt (Pink),Clothing,569.0,367.0
+192,CL-0082,Fleece Shirt (Green),Clothing,949.0,495.0
+193,CL-0083,Printed Palazzo (Gold),Clothing,769.0,410.0
+194,CL-0084,Printed Palazzo (Black),Clothing,279.0,180.0
+195,CL-0085,Embroidered Jacket (Green),Clothing,709.0,465.0
+196,CL-0086,Embroidered Kurti (White),Clothing,519.0,346.0
+197,CL-0087,Cotton Kurti (White),Clothing,1009.0,594.0
+198,CL-0088,Embroidered Shirt (Gold),Clothing,619.0,398.0
+199,CL-0089,Denim Jacket (Grey),Clothing,1249.0,726.0
+200,CL-0090,Denim T-Shirt (Red),Clothing,1519.0,904.0
+201,CL-0091,Denim Shirt (Blue),Clothing,799.0,489.0
+202,CL-0092,Linen T-Shirt (Green),Clothing,889.0,473.0
+203,CL-0093,Fleece T-Shirt (Red),Clothing,1049.0,551.0
+204,CL-0094,Cotton Kurti (Green),Clothing,849.0,532.0
+205,CL-0095,Denim Hoodie (White),Clothing,1919.0,1197.0
+206,CL-0096,Cotton Kurti (Grey),Clothing,369.0,236.0
+207,CL-0097,Denim Hoodie (Black),Clothing,1319.0,815.0
+208,CL-0098,Fleece Shirt (Green),Clothing,869.0,541.0
+209,CL-0099,Printed Jacket (Gold),Clothing,749.0,439.0
+210,CL-0100,Cotton Kurti (Black),Clothing,749.0,508.0
+211,CL-0101,Denim Shirt (Blue),Clothing,2179.0,1385.0
+212,CL-0102,Denim Kurti (Red),Clothing,1419.0,856.0
+213,CL-0103,Linen Hoodie (Grey),Clothing,969.0,638.0
+214,CL-0104,Cotton T-Shirt (Gold),Clothing,1079.0,708.0
+215,CL-0105,Fleece Shirt (Green),Clothing,679.0,438.0
+216,CL-0106,Cotton Palazzo (Pink),Clothing,919.0,589.0
+217,CL-0107,Cotton T-Shirt (Blue),Clothing,679.0,422.0
+218,CL-0108,Fleece Jacket (Grey),Clothing,789.0,441.0
+219,CL-0109,Printed T-Shirt (Green),Clothing,1409.0,942.0
+220,CL-0110,Cotton Shirt (Gold),Clothing,589.0,352.0
+221,CL-0111,Linen Shirt (White),Clothing,289.0,176.0
+222,CL-0112,Embroidered Palazzo (Pink),Clothing,1929.0,1200.0
+223,CL-0113,Fleece Hoodie (Black),Clothing,1059.0,600.0
+224,CL-0114,Fleece Palazzo (Pink),Clothing,589.0,399.0
+225,CL-0115,Cotton Kurti (Black),Clothing,729.0,437.0
+226,CL-0116,Embroidered Palazzo (White),Clothing,599.0,407.0
+227,CL-0117,Printed Hoodie (Red),Clothing,619.0,346.0
+228,CL-0118,Printed T-Shirt (Black),Clothing,799.0,504.0
+229,CL-0119,Printed Hoodie (Pink),Clothing,1659.0,978.0
+230,CL-0120,Printed Hoodie (Gold),Clothing,1579.0,1049.0
+231,EL-0001,Pro Bluetooth Speaker (White),Electronics Accessories,249.0,179.0
+232,EL-0002,Braided Phone Case (Black),Electronics Accessories,509.0,292.0
+233,EL-0003,Mini Screen Guard (Gold),Electronics Accessories,469.0,333.0
+234,EL-0004,Mini Phone Case (Blue),Electronics Accessories,329.0,191.0
+235,EL-0005,Shockproof Screen Guard (Black),Electronics Accessories,789.0,481.0
+236,EL-0006,Fast-Charge Power Bank 10000mAh (Gold),Electronics Accessories,469.0,284.0
+237,EL-0007,Slim Bluetooth Speaker (Black),Electronics Accessories,449.0,263.0
+238,EL-0008,Slim Wireless Earbuds (Red),Electronics Accessories,419.0,291.0
+239,EL-0009,Fast-Charge Type-C Cable (Grey),Electronics Accessories,669.0,435.0
+240,EL-0010,Shockproof Screen Guard (White),Electronics Accessories,359.0,209.0
+241,EL-0011,Fast-Charge Screen Guard (Blue),Electronics Accessories,899.0,554.0
+242,EL-0012,Pro Power Bank 10000mAh (Pink),Electronics Accessories,329.0,214.0
+243,EL-0013,Slim Bluetooth Speaker (Black),Electronics Accessories,519.0,318.0
+244,EL-0014,Slim Screen Guard (Green),Electronics Accessories,459.0,309.0
+245,EL-0015,Slim Wireless Earbuds (Pink),Electronics Accessories,459.0,301.0
+246,EL-0016,Slim Phone Case (Red),Electronics Accessories,289.0,196.0
+247,EL-0017,Slim Type-C Cable (Gold),Electronics Accessories,439.0,248.0
+248,EL-0018,Mini Bluetooth Speaker (Green),Electronics Accessories,559.0,366.0
+249,EL-0019,Slim Power Bank 10000mAh (Pink),Electronics Accessories,379.0,242.0
+250,EL-0020,Fast-Charge Type-C Cable (Red),Electronics Accessories,529.0,311.0
+251,EL-0021,Braided Wireless Earbuds (Blue),Electronics Accessories,919.0,640.0
+252,EL-0022,Slim Phone Case (Pink),Electronics Accessories,239.0,141.0
+253,EL-0023,Braided Wireless Earbuds (Pink),Electronics Accessories,1169.0,752.0
+254,EL-0024,Slim Wireless Earbuds (White),Electronics Accessories,349.0,215.0
+255,EL-0025,Slim Bluetooth Speaker (Grey),Electronics Accessories,769.0,553.0
+256,EL-0026,Mini Power Bank 10000mAh (Gold),Electronics Accessories,479.0,326.0
+257,EL-0027,Fast-Charge Power Bank 10000mAh (Green),Electronics Accessories,589.0,361.0
+258,EL-0028,Pro Type-C Cable (Red),Electronics Accessories,309.0,174.0
+259,EL-0029,Braided Bluetooth Speaker (Gold),Electronics Accessories,1659.0,949.0
+260,EL-0030,Slim Screen Guard (Blue),Electronics Accessories,299.0,184.0
+261,EL-0031,Shockproof Wireless Earbuds (Green),Electronics Accessories,439.0,306.0
+262,EL-0032,Braided Power Bank 10000mAh (Green),Electronics Accessories,659.0,404.0
+263,EL-0033,Mini Wireless Earbuds (White),Electronics Accessories,409.0,266.0
+264,EL-0034,Pro Type-C Cable (Gold),Electronics Accessories,879.0,535.0
+265,EL-0035,Pro Power Bank 10000mAh (Red),Electronics Accessories,939.0,629.0
+266,EL-0036,Slim Phone Case (Blue),Electronics Accessories,559.0,327.0
+267,EL-0037,Shockproof Screen Guard (Green),Electronics Accessories,189.0,117.0
+268,EL-0038,Slim Power Bank 10000mAh (Black),Electronics Accessories,559.0,399.0
+269,EL-0039,Braided Screen Guard (Blue),Electronics Accessories,389.0,228.0
+270,EL-0040,Fast-Charge Type-C Cable (Black),Electronics Accessories,379.0,270.0
+271,EL-0041,Slim Phone Case (Red),Electronics Accessories,459.0,276.0
+272,EL-0042,Slim Power Bank 10000mAh (Green),Electronics Accessories,419.0,237.0
+273,EL-0043,Shockproof Screen Guard (Pink),Electronics Accessories,1669.0,981.0
+274,EL-0044,Pro Type-C Cable (Pink),Electronics Accessories,379.0,211.0
+275,EL-0045,Mini Type-C Cable (Gold),Electronics Accessories,169.0,108.0
+276,EL-0046,Pro Wireless Earbuds (Blue),Electronics Accessories,439.0,269.0
+277,EL-0047,Braided Phone Case (Gold),Electronics Accessories,289.0,160.0
+278,EL-0048,Mini Phone Case (Green),Electronics Accessories,209.0,149.0
+279,EL-0049,Mini Phone Case (Grey),Electronics Accessories,559.0,393.0
+280,EL-0050,Braided Type-C Cable (Gold),Electronics Accessories,399.0,228.0
+281,EL-0051,Fast-Charge Phone Case (Grey),Electronics Accessories,449.0,319.0
+282,EL-0052,Mini Wireless Earbuds (Grey),Electronics Accessories,479.0,288.0
+283,EL-0053,Braided Bluetooth Speaker (Pink),Electronics Accessories,739.0,424.0
+284,EL-0054,Mini Screen Guard (Green),Electronics Accessories,459.0,273.0
+285,EL-0055,Slim Wireless Earbuds (Green),Electronics Accessories,1079.0,722.0
+286,EL-0056,Mini Type-C Cable (Green),Electronics Accessories,289.0,167.0
+287,EL-0057,Fast-Charge Bluetooth Speaker (Gold),Electronics Accessories,979.0,540.0
+288,EL-0058,Fast-Charge Power Bank 10000mAh (Gold),Electronics Accessories,959.0,589.0
+289,EL-0059,Mini Bluetooth Speaker (Blue),Electronics Accessories,619.0,405.0
+290,EL-0060,Slim Power Bank 10000mAh (Red),Electronics Accessories,209.0,149.0
+291,EL-0061,Shockproof Wireless Earbuds (Blue),Electronics Accessories,259.0,166.0
+292,EL-0062,Pro Power Bank 10000mAh (Blue),Electronics Accessories,249.0,164.0
+293,EL-0063,Braided Type-C Cable (Gold),Electronics Accessories,809.0,482.0
+294,EL-0064,Pro Power Bank 10000mAh (Green),Electronics Accessories,629.0,417.0
+295,EL-0065,Pro Bluetooth Speaker (Gold),Electronics Accessories,469.0,270.0
+296,EL-0066,Mini Wireless Earbuds (Gold),Electronics Accessories,609.0,431.0
+297,EL-0067,Fast-Charge Power Bank 10000mAh (Red),Electronics Accessories,469.0,328.0
+298,EL-0068,Shockproof Phone Case (White),Electronics Accessories,389.0,219.0
+299,EL-0069,Pro Bluetooth Speaker (Blue),Electronics Accessories,839.0,512.0
+300,EL-0070,Pro Phone Case (Grey),Electronics Accessories,139.0,84.0
+301,EL-0071,Shockproof Wireless Earbuds (Green),Electronics Accessories,269.0,155.0
+302,EL-0072,Shockproof Type-C Cable (White),Electronics Accessories,1039.0,719.0
+303,EL-0073,Braided Screen Guard (Gold),Electronics Accessories,809.0,560.0
+304,EL-0074,Mini Bluetooth Speaker (Black),Electronics Accessories,939.0,532.0
+305,EL-0075,Shockproof Power Bank 10000mAh (Grey),Electronics Accessories,329.0,192.0
+306,EL-0076,Fast-Charge Screen Guard (Pink),Electronics Accessories,849.0,482.0
+307,EL-0077,Pro Wireless Earbuds (Blue),Electronics Accessories,759.0,436.0
+308,EL-0078,Fast-Charge Wireless Earbuds (Grey),Electronics Accessories,809.0,520.0
+309,EL-0079,Fast-Charge Type-C Cable (Blue),Electronics Accessories,859.0,522.0
+310,EL-0080,Fast-Charge Power Bank 10000mAh (Black),Electronics Accessories,619.0,420.0
+311,EL-0081,Braided Bluetooth Speaker (Black),Electronics Accessories,499.0,299.0
+312,EL-0082,Slim Screen Guard (Blue),Electronics Accessories,659.0,455.0
+313,EL-0083,Shockproof Type-C Cable (Gold),Electronics Accessories,649.0,416.0
+314,EL-0084,Mini Type-C Cable (Pink),Electronics Accessories,959.0,670.0
+315,EL-0085,Pro Screen Guard (Black),Electronics Accessories,219.0,126.0
+316,EL-0086,Shockproof Wireless Earbuds (Green),Electronics Accessories,389.0,272.0
+317,EL-0087,Mini Bluetooth Speaker (Pink),Electronics Accessories,739.0,498.0
+318,EL-0088,Slim Bluetooth Speaker (Black),Electronics Accessories,459.0,286.0
+319,EL-0089,Fast-Charge Power Bank 10000mAh (Grey),Electronics Accessories,739.0,413.0
+320,EL-0090,Mini Screen Guard (Grey),Electronics Accessories,319.0,188.0
+321,HM-0001,Wooden Planter (White),Home Products,689.0,418.0
+322,HM-0002,Scented Wall Clock (White),Home Products,1259.0,821.0
+323,HM-0003,Minimal Cushion Cover (Gold),Home Products,649.0,328.0
+324,HM-0004,Wooden Candle Set (Green),Home Products,1389.0,816.0
+325,HM-0005,Ceramic Candle Set (Green),Home Products,1039.0,666.0
+326,HM-0006,Handcrafted Storage Basket (Blue),Home Products,539.0,330.0
+327,HM-0007,Ceramic LED String Lights (Black),Home Products,1469.0,903.0
+328,HM-0008,Scented Wall Clock (White),Home Products,479.0,293.0
+329,HM-0009,Scented Storage Basket (Pink),Home Products,529.0,283.0
+330,HM-0010,Wooden Wall Clock (Green),Home Products,1149.0,658.0
+331,HM-0011,Boho Candle Set (Gold),Home Products,759.0,382.0
+332,HM-0012,Handcrafted LED String Lights (Blue),Home Products,1399.0,773.0
+333,HM-0013,Minimal Storage Basket (Green),Home Products,509.0,298.0
+334,HM-0014,Ceramic Cushion Cover (Gold),Home Products,529.0,298.0
+335,HM-0015,Wooden Cushion Cover (Black),Home Products,719.0,421.0
+336,HM-0016,Handcrafted Storage Basket (Red),Home Products,689.0,359.0
+337,HM-0017,Boho Wall Clock (Blue),Home Products,1099.0,657.0
+338,HM-0018,Scented Candle Set (Black),Home Products,1709.0,1060.0
+339,HM-0019,Scented Cushion Cover (White),Home Products,1399.0,784.0
+340,HM-0020,Ceramic Wall Clock (Gold),Home Products,1589.0,830.0
+341,HM-0021,Ceramic Wall Clock (Gold),Home Products,709.0,366.0
+342,HM-0022,Scented Wall Clock (Red),Home Products,789.0,453.0
+343,HM-0023,Boho Storage Basket (Grey),Home Products,1189.0,724.0
+344,HM-0024,Boho Storage Basket (Red),Home Products,349.0,192.0
+345,HM-0025,Wooden Wall Clock (Pink),Home Products,1669.0,983.0
+346,HM-0026,Minimal Storage Basket (Red),Home Products,1119.0,608.0
+347,HM-0027,Ceramic Planter (Gold),Home Products,919.0,505.0
+348,HM-0028,Handcrafted Storage Basket (Black),Home Products,509.0,316.0
+349,HM-0029,Boho Candle Set (Blue),Home Products,1269.0,781.0
+350,HM-0030,Boho Planter (Blue),Home Products,969.0,500.0
+351,HM-0031,Ceramic Cushion Cover (Gold),Home Products,669.0,417.0
+352,HM-0032,Minimal Cushion Cover (White),Home Products,1279.0,745.0
+353,HM-0033,Ceramic Candle Set (Pink),Home Products,3479.0,2169.0
+354,HM-0034,Scented Planter (Pink),Home Products,909.0,525.0
+355,HM-0035,Scented Storage Basket (Grey),Home Products,569.0,294.0
+356,HM-0036,Minimal Candle Set (Black),Home Products,1629.0,961.0
+357,HM-0037,Scented Candle Set (Blue),Home Products,849.0,442.0
+358,HM-0038,Minimal Candle Set (Pink),Home Products,969.0,540.0
+359,HM-0039,Minimal Cushion Cover (Gold),Home Products,1709.0,1042.0
+360,HM-0040,Boho LED String Lights (Black),Home Products,729.0,378.0
+361,HM-0041,Minimal LED String Lights (Grey),Home Products,1259.0,793.0
+362,HM-0042,Wooden LED String Lights (Black),Home Products,1879.0,962.0
+363,HM-0043,Ceramic Planter (White),Home Products,589.0,362.0
+364,HM-0044,Scented Candle Set (Blue),Home Products,1349.0,684.0
+365,HM-0045,Ceramic Cushion Cover (Blue),Home Products,889.0,552.0
+366,HM-0046,Minimal Storage Basket (White),Home Products,1189.0,688.0
+367,HM-0047,Scented Wall Clock (Grey),Home Products,539.0,290.0
+368,HM-0048,Handcrafted Planter (Black),Home Products,1049.0,598.0
+369,HM-0049,Handcrafted Candle Set (White),Home Products,1259.0,675.0
+370,HM-0050,Boho Storage Basket (Pink),Home Products,1109.0,725.0
+371,HM-0051,Handcrafted Storage Basket (Green),Home Products,1359.0,877.0
+372,HM-0052,Minimal Wall Clock (Grey),Home Products,1749.0,974.0
+373,HM-0053,Handcrafted Planter (Gold),Home Products,639.0,408.0
+374,HM-0054,Minimal Planter (Grey),Home Products,2949.0,1610.0
+375,HM-0055,Ceramic Cushion Cover (Grey),Home Products,709.0,454.0
+376,HM-0056,Minimal Cushion Cover (Gold),Home Products,669.0,372.0
+377,HM-0057,Boho Storage Basket (Pink),Home Products,529.0,343.0
+378,HM-0058,Handcrafted Planter (Green),Home Products,889.0,581.0
+379,HM-0059,Boho Cushion Cover (Red),Home Products,1099.0,695.0
+380,HM-0060,Handcrafted Planter (Grey),Home Products,759.0,406.0
+381,HM-0061,Scented Cushion Cover (Pink),Home Products,909.0,457.0
+382,HM-0062,Boho Wall Clock (Black),Home Products,1089.0,560.0
+383,HM-0063,Scented LED String Lights (Green),Home Products,709.0,413.0
+384,HM-0064,Scented Wall Clock (White),Home Products,849.0,457.0
+385,HM-0065,Minimal Candle Set (Blue),Home Products,929.0,525.0
+386,HM-0066,Ceramic Planter (Blue),Home Products,999.0,625.0
+387,HM-0067,Ceramic LED String Lights (Red),Home Products,879.0,548.0
+388,HM-0068,Scented Cushion Cover (Gold),Home Products,3049.0,1555.0
+389,HM-0069,Wooden Storage Basket (Red),Home Products,549.0,290.0
+390,HM-0070,Boho Wall Clock (Red),Home Products,819.0,451.0
+391,HM-0071,Minimal Storage Basket (Blue),Home Products,549.0,330.0
+392,HM-0072,Wooden LED String Lights (Black),Home Products,639.0,385.0
+393,HM-0073,Boho Wall Clock (Gold),Home Products,1109.0,628.0
+394,HM-0074,Handcrafted Wall Clock (Gold),Home Products,1209.0,664.0
+395,HM-0075,Boho LED String Lights (Grey),Home Products,989.0,602.0
+396,HM-0076,Minimal Cushion Cover (Grey),Home Products,979.0,508.0
+397,HM-0077,Wooden Cushion Cover (Red),Home Products,1169.0,750.0
+398,HM-0078,Ceramic Wall Clock (Gold),Home Products,409.0,250.0
+399,HM-0079,Minimal Cushion Cover (Grey),Home Products,1389.0,878.0
+400,HM-0080,Wooden Cushion Cover (Gold),Home Products,509.0,293.0
